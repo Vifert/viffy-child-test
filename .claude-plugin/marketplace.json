@@ -1,0 +1,1 @@
+{ "name": "viffy-child-test", "owner": { "name": "throwaway" }, "plugins": [{ "name": "child-test", "description": "One skill for a child session test", "version": "0.0.1", "source": "./" }] }
